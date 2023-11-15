@@ -34,7 +34,7 @@ checked_class(
         {"a": 1},
     )
 
-# this should raise a TypeError
+# this should raise a TypeError because a is not an int
 checked_class(
         "1",
         [[1]],

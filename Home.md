@@ -8,7 +8,7 @@ Using the type hint `float` also allows `int` variables. In this case, the given
 ## Parameters of the `check_types` decorator function:
 * `warnings`: _True/False_ || _optional, default=True_ || if True print a warning, when a type hint of a variable cannot be checked
 
-### An example:
+## Example:
 <pre><code>from typingchecker import check_types
 from typing import Union
 

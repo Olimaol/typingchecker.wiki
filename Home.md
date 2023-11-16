@@ -1,6 +1,6 @@
 # typingchecker package wiki
 If you use typing annotations in your python script, you can check them dynamically with this package.
-Just add the `check_types` function as decorator to your functions.
+Just add the `check_types()` function as decorator to your functions.
 
 ## The type hint `float`
 Using the type hint `float` also allows `int` variables. In this case, the given int variables are automatically converted to `float`.

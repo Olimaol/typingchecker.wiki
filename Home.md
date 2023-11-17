@@ -3,10 +3,11 @@ If you use typing annotations in your python script, you can check them dynamica
 Just add the `check_types()` function as decorator to your functions.
 
 ## The type hint `float`
-Using the type hint `float` also allows `int` variables. In this case, the given int variables are automatically converted to `float`.
+By default, using the type hint `float` also allows `int` variables. In this case, the given int variables are automatically converted to `float`. By setting the parameter `strictfloat = True` you can prevent this (then `int` variables raise errors).
 
 ## Parameters of the `check_types` decorator function:
-* `warnings`: _True/False_ || _optional, default=True_ || if True print a warning, when a type hint of a variable cannot be checked
+* `warnings`: _True/False_ || _optional, default=True_ || If True print a warning, when a type hint of a variable cannot be checked
+* `strictfloat`: _True/False_ || _optional, default=False_ || If True, ints will raise an error if a float is expected, by default False, in which case ints will be converted to floats
 
 ## Example:
 <pre><code>from typingchecker import check_types
